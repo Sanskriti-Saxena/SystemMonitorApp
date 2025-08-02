@@ -1,0 +1,10 @@
+# Ignore build and Visual Studio files
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+*.vsidx
+*.db
